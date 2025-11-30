@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8"> 
+    <title>Калькулятор</title>
+    <link rel="stylesheet" href="calculator.css">
+</head>
+
+<body>
+    <!-- Кнопка смены темы -->
+    <button id="themeBtn" class="theme-btn">🌙</button>
+    
+    <div class="lab-title">ЛАБОРАТОРНАЯ РАБОТА №1</div>
+    
+    <div class="lab-purpose">
+        Целью работы является <mark class="highlight">знакомство</mark> с инструментами построения пользовательских интерфейсов web-сайтов: 
+        <mark class="highlight">HTML</mark> и <mark class="highlight">CSS</mark>. Создание статической верстки калькулятора и его стилизация 
+        с последующей доработкой согласно индивидуальному заданию
+    </div>
+    
+    <div class="calculator-container">
+        <div class="calculator">
+            <div id="result" class="result">
+                0
+            </div>
+
+            <div class="buttons">
+                <div class="row">
+                    <button id="btn_op_clear" class="my-btn secondary">C</button>
+                    <button id="btn_op_sign" class="my-btn secondary">+/-</button>
+                    <button id="btn_op_percent" class="my-btn secondary">%</button>
+                    <button id="btn_op_div" class="my-btn primary">/</button>
+                </div>
+
+                <div class="row">
+                    <button id="btn_digit_7" class="my-btn">7</button>
+                    <button id="btn_digit_8" class="my-btn">8</button>
+                    <button id="btn_digit_9" class="my-btn">9</button>
+                    <button id="btn_op_mult" class="my-btn primary">x</button>
+                </div>
+
+                <div class="row">
+                    <button id="btn_digit_4" class="my-btn">4</button>
+                    <button id="btn_digit_5" class="my-btn">5</button>
+                    <button id="btn_digit_6" class="my-btn">6</button>
+                    <button id="btn_op_minus" class="my-btn primary">-</button>
+                </div>
+
+                <div class="row">
+                    <button id="btn_digit_1" class="my-btn">1</button>
+                    <button id="btn_digit_2" class="my-btn">2</button>
+                    <button id="btn_digit_3" class="my-btn">3</button>
+                    <button id="btn_op_plus" class="my-btn primary">+</button>
+                </div>
+
+                <div class="row">
+                    <button id="btn_digit_0" class="my-btn">0</button>
+                    <button id="btn_digit_dot" class="my-btn">.</button>
+                    <button id="btn_op_equal" class="my-btn primary execute">=</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Выпадающий список с отзывом -->
+        <select class="feedback-select">
+            <option value="" disabled selected>Помог ли калькулятор?</option>
+            <option value="yes">Да, помог</option>
+            <option value="no">Нет, не помог</option>
+        </select>
+        
+        <!-- Сворачивающиеся подробности -->
+        <details class="details">
+            <summary>Автор</summary>
+            <div class="details-content">
+                Леонтьева Вера Анатольевна<br>
+                ИБМ3-54Б
+            </div>
+        </details>
+        
+        <!-- Кнопка GitHub под калькулятором -->
+        <a href="https://github.com" target="_blank" class="github-btn">
+            GitHub
+        </a>
+    </div>
+    
+    <!-- Подпись в самом низу страницы -->
+    <div class="lab-footer">ЛР выполнила Леонтьева Вера Анатольевна</div>
+
+    <script>
+        const themeBtn = document.getElementById('themeBtn');
+        const body = document.body;
+        
+        themeBtn.addEventListener('click', function() {
+            body.classList.toggle('dark-theme');
+            themeBtn.textContent = body.classList.contains('dark-theme') ? '☀️' : '🌙';
+        });
+    </script>
+</body>
+</html>

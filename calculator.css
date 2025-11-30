@@ -1,0 +1,271 @@
+.my-btn {
+  margin-right: 5px;
+  margin-top: 5px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  background: #515151;
+  color: white;
+  font-size: 1.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 300;
+  cursor: pointer;
+  user-select: none;
+}
+
+.my-btn:hover {
+  background: darkgray;
+}
+
+.my-btn:active {
+  filter: brightness(130%);
+}
+
+.my-btn.primary {
+  background: #1F2093;
+}
+
+.my-btn.secondary {
+  background: #a6a6a6;
+}
+
+.my-btn.execute {
+  width: 110px;
+  border-radius: 34px;
+}
+
+/* Смена темы */
+.theme-btn {
+  background: #1F2093;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Ночная тема*/
+body.dark-theme {
+  background: rgba(0, 0, 0, 0.9);
+  color: white;
+}
+
+body.dark-theme .lab-title {
+  color: #ffffff;
+}
+
+body.dark-theme .lab-purpose {
+  background: rgba(50, 50, 50, 0.9);
+  color: white;
+}
+
+body.dark-theme .lab-footer {
+  color: #ffffff;
+}
+
+body.dark-theme .calculator {
+  background: rgba(50, 50, 50, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body.dark-theme .result {
+  background: #d3d3d3;
+  color: #333;
+}
+
+body.dark-theme .feedback-select {
+  background: #2a2a2a;
+  color: white;
+  border-color: #666;
+}
+
+body.dark-theme .details summary {
+  background: #1F2093;
+}
+
+body.dark-theme .details-content {
+  background: rgba(50, 50, 50, 0.9);
+  color: white;
+}
+
+body.dark-theme .highlight {
+  background-color: #1F2093;
+  color: white;
+}
+
+/* Светлая тема */
+body:not(.dark-theme) .result {
+  background: #808080;
+}
+
+body:not(.dark-theme) .highlight {
+  background-color: #1F2093;
+  color: white;
+}
+
+/* GitHub */
+.github-btn {
+  width: 240px;
+  height: 40px;
+  border-radius: 8px;
+  border: none;
+  background: #000000;
+  color: white;
+  font-size: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 20px;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.github-btn:hover {
+  background: #333333;
+}
+
+/* Выпадающий список */
+.feedback-select {
+  width: 240px;
+  height: 40px;
+  border-radius: 8px;
+  border: 2px solid #515151;
+  background: white;
+  color: #333;
+  font-size: 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 0 10px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.feedback-select:focus {
+  outline: none;
+  border-color: #1F2093;
+}
+
+/* Подробности */
+.details {
+  width: 240px;
+  margin-top: 15px;
+}
+
+.details summary {
+  background: #1F2093;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  list-style: none;
+  text-align: center;
+}
+
+.details summary:hover {
+  background: #666;
+}
+
+.details-content {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 15px;
+  border-radius: 0 0 8px 8px;
+  margin-top: 2px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* Заголовок */
+.lab-title {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #1F2093;
+}
+
+/* Цель работы */
+.lab-purpose {
+  width: 600px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.highlight {
+  background-color: #1F2093;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Подпись снизу */
+.lab-footer {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: italic;
+  font-size: 1rem;
+  margin-top: 30px;
+  color: #333;
+}
+
+.result {
+  width: 220px;
+  height: 40px;
+  margin-bottom: 15px;
+  padding-right: 10px;
+  background: #808080;
+  text-align: right;
+  color: #ffffff;
+  padding: 5px;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 300;
+}
+
+/* Фон */
+body {
+  background: rgba(183, 181, 181, 0.9);
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: background 0.3s ease, color 0.3s ease;
+  position: relative;
+}
+
+.calculator-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.calculator {
+  background: rgba(255, 255, 255, 0.507);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
